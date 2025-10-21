@@ -81,7 +81,7 @@ function saveBookmark() {
   var formattedURL = url.match(/^https?:\/\//) ? url : 'https://' + url;
 
   // Get bookmarks from localStorage
-  let bookmarks = JSON.parse(localStorage.getItem('bookmarks')) || [];
+  var bookmarks = JSON.parse(localStorage.getItem('bookmarks')) || [];
 
   // Add new bookmark
   bookmarks.push({ name, url: formattedURL });
@@ -105,7 +105,7 @@ function displayBookmarks() {
   tableBody.innerHTML = '';
 
   if (bookmarks.length === 0) {
-    tableBody.innerHTML = '<tr><td colspan="4"></td></tr>';
+    tableBody.innerHTML = '<tr><td colspan="4">Enter Bookmark argook</td></tr>';
     return;
   }
 
